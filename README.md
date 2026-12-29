@@ -41,7 +41,7 @@ Some formulas use Excel structured table references. For the best compatibility,
 
 
 ### Student Data
-![Student Data](images/student.png)
+![Student Data](Student Data.png)
 
 ### Sales Data
 ![Sales Data](images/sales.png)
