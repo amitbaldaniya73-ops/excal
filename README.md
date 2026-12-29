@@ -39,17 +39,6 @@ Requirements
 - A compatible spreadsheet application such as LibreOffice Calc.
 Some formulas use Excel structured table references. For the best compatibility, open the workbook in Microsoft Excel.
 
-
-### Student Data
-![Student Data](Student Data.png)
-
-### Sales Data
-![Sales Data](images/sales.png)
-
-### Employee Data
-![Employee Data](images/employee.png)
-
-
 How to Use
 1. Download or clone this repository.
 2. Open PR1 (2).xlsx in Microsoft Excel.
